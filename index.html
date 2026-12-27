@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172317">
+  <meta name="description" content="ZombieMod — Minecraft-серверы с атмосферой выживания, зомби и приключений.">
+  <title>ZombieMod — Minecraft сервер</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rubik:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-glow"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ZombieMod — главная">
+      <span class="brand-mark"><span class="brand-eye"></span><span class="brand-eye second"></span><span class="brand-mouth"></span></span>
+      <span class="brand-name">ZOMBIE<span>MOD</span><small> MINECRAFT NETWORK</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#servers">СЕРВЕРЫ</a><a href="#features">ВОЗМОЖНОСТИ</a><a href="#how">КАК НАЧАТЬ</a>
+      <a class="nav-discord" href="#community">СООБЩЕСТВО <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="pulse"></span> ВЫЖИВАНИЕ НАЧИНАЕТСЯ ЗДЕСЬ</div>
+        <h1>МИР УЖЕ<br><span>ЗАРАЖЁН.</span></h1>
+        <p class="hero-lead">Зомби уже рядом. Команда против заражённых.<br>Добро пожаловать в ZombieMod — режим в духе CS 1.6.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#servers">ИГРАТЬ СЕЙЧАС <span>→</span></a>
+          <a class="btn btn-ghost" href="#features">УЗНАТЬ БОЛЬШЕ</a>
+        </div>
+        <div class="hero-note"><span class="tiny-cube"></span> JAVA EDITION <i></i> ВЕРСИЯ СМОТРИТЕ В ОПИСАНИИ СЕРВЕРА</div>
+      </div>
+      <div class="hero-art" aria-label="Пиксельный зомби">
+        <div class="moon"></div><div class="pixel-cloud cloud-a"></div><div class="pixel-cloud cloud-b"></div>
+        <div class="zombie">
+          <div class="z-head"><i class="z-eye left"></i><i class="z-eye right"></i><i class="z-nose"></i><i class="z-jaw"></i></div>
+          <div class="z-body"><i class="shirt-mark"></i></div>
+          <div class="z-arm arm-left"></div><div class="z-arm arm-right"></div>
+          <div class="z-leg leg-left"></div><div class="z-leg leg-right"></div>
+        </div>
+        <div class="ground"></div>
+        <div class="art-caption"><span class="caption-dot"></span> НЕ ОСТАВАЙСЯ ОДИН</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 03</span><div class="hero-line"></div><span>НОЧЬ БЛИЖЕ, ЧЕМ КАЖЕТСЯ</span></div>
+    </section>
+
+    <section class="server-section section-wrap" id="servers">
+      <div class="section-heading">
+        <div><div class="section-kicker">ПОДКЛЮЧАЙСЯ К НАМ</div><h2>ВЫБЕРИ СВОЙ <span>СЕРВЕР</span></h2></div>
+        <p>Два прокси-адреса ведут на один игровой сервер.<br>Выбирай любой доступный адрес и подключайся.</p>
+      </div>
+      <div class="server-grid" id="server-list">
+        <article class="server-card">
+          <div class="server-top"><span class="server-tag">SERVER 01</span><span class="status"><i></i> ПРОВЕРКА...</span></div>
+          <div class="server-icon">☣</div><h3>ПРОКСИ №1</h3><p class="server-desc">Первый адрес подключения к ZombieMod.</p>
+          <div class="server-meta"><span>ОНЛАЙН</span><strong class="online-count">— / —</strong></div>
+          <div class="online-bar"><i></i></div>
+          <div class="address-label">АДРЕС СЕРВЕРА</div>
+          <div class="address-row"><code class="server-address">ЗАГРУЗКА...</code><button class="copy-btn" aria-label="Скопировать адрес">▣</button></div>
+          <button class="join-btn">СКОПИРОВАТЬ IP <span>↗</span></button>
+        </article>
+        <article class="server-card featured">
+          <div class="server-top"><span class="server-tag">SERVER 02</span><span class="status"><i></i> ПРОВЕРКА...</span></div>
+          <div class="server-icon">⚒</div><h3>ПРОКСИ №2</h3><p class="server-desc">Резервный адрес подключения к тому же серверу.</p>
+          <div class="server-meta"><span>ОНЛАЙН</span><strong class="online-count">— / —</strong></div>
+          <div class="online-bar"><i></i></div>
+          <div class="address-label">АДРЕС СЕРВЕРА</div>
+          <div class="address-row"><code class="server-address">ЗАГРУЗКА...</code><button class="copy-btn" aria-label="Скопировать адрес">▣</button></div>
+          <button class="join-btn">СКОПИРОВАТЬ IP <span>↗</span></button>
+        </article>
+      </div>
+      <p class="section-footnote"><span>!</span> Не получается подключиться? Проверь версию Minecraft и правильность адреса.</p>
+    </section>
+
+    <section class="features-section" id="features">
+      <div class="section-wrap">
+        <div class="center-heading"><div class="section-kicker">ПОЧЕМУ ZOMBIEMOD</div><h2>ТВОЁ ВЫЖИВАНИЕ — <span>ТВОИ ПРАВИЛА</span></h2><p>Режим зомби из Counter-Strike 1.6 в Minecraft.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><div class="feature-icon">▦</div><h3>АТМОСФЕРА</h3><p>Знакомая атмосфера Zombie Mod, перенесённая в Minecraft 1.16.5.</p><span class="feature-number">01</span></article>
+          <article class="feature-card"><div class="feature-icon">⚔</div><h3>ПРИКЛЮЧЕНИЯ</h3><p>Играй за выживших или зомби и участвуй в раундах режима.</p><span class="feature-number">02</span></article>
+          <article class="feature-card"><div class="feature-icon">♟</div><h3>СООБЩЕСТВО</h3><p>Объединяйся с командой и попробуй повторить ту самую динамику CS 1.6.</p><span class="feature-number">03</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section section-wrap" id="how">
+      <div class="steps-copy"><div class="section-kicker">ВСЁ ПРОСТО</div><h2>ТРИ ШАГА<br>ДО <span>ИГРЫ</span></h2><p>Выбери один из двух прокси-адресов и подключайся к одному игровому серверу.</p></div>
+      <div class="steps-list">
+        <div class="step"><b>01</b><div><h3>ЗАПУСТИ MINECRAFT</h3><p>Запусти Minecraft Java Edition версии 1.16.5.</p></div></div>
+        <div class="step"><b>02</b><div><h3>ДОБАВЬ СЕРВЕР</h3><p>Перейди в «Сетевая игра» → «Добавить сервер» и вставь любой из IP.</p></div></div>
+        <div class="step"><b>03</b><div><h3>ЗАХОДИ И ВЫЖИВАЙ</h3><p>Сохрани адрес и заходи в ZombieMod!</p></div></div>
+      </div>
+    </section>
+
+    <section class="community-section" id="community">
+      <div class="community-inner"><div class="section-kicker">БУДЬ НА СВЯЗИ</div><h2>УВИДИМСЯ <span>В ИГРЕ</span></h2><p>Следи за новостями проекта и общайся с другими игроками.</p><a class="btn btn-primary" href="https://discord.com/" target="_blank" rel="noopener">НАШЕ СООБЩЕСТВО <span>↗</span></a><small>ЗАМЕНИ ССЫЛКУ НА СВОЙ DISCORD В ФАЙЛЕ index.html</small></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="footer-brand" href="#home">☣ ZOMBIEMOD</a><span>© <span id="year"></span> ZOMBIEMOD.FUN</span><a href="#home">НАВЕРХ ↑</a></footer>
+
+  <div class="disclaimer-backdrop" id="disclaimer" role="dialog" aria-modal="true" aria-labelledby="disclaimer-title">
+    <div class="disclaimer-box">
+      <div class="disclaimer-icon">!</div>
+      <div class="section-kicker">ВАЖНАЯ ИНФОРМАЦИЯ</div>
+      <h2 id="disclaimer-title">НЕОФИЦИАЛЬНЫЙ ПРОЕКТ</h2>
+      <p>Этот сайт и сервер ZombieMod не связаны с Mojang Studios, Microsoft или Valve и не являются официальными продуктами этих компаний.</p>
+      <p>ZombieMod — независимый фанатский игровой проект. Режим вдохновлён Zombie Mod из Counter-Strike 1.6 и реализован в Minecraft 1.16.5.</p>
+      <button type="button" class="btn btn-primary disclaimer-accept" id="disclaimer-accept">Я ПОНИМАЮ, ПРОДОЛЖИТЬ <span>→</span></button>
+    </div>
+  </div>
+\n  <div class="toast" role="status" aria-live="polite">IP скопирован!</div>
+  <script src="config.js"></script><script src="script.js"></script>
+</body>
+</html>
